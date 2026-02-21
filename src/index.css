@@ -1,0 +1,148 @@
+@import "tailwindcss";
+
+@theme {
+  --color-carbon-black: #0a0a0a;
+  --color-electric-blue: #00d2ff;
+  --color-neon-blue: #0072ff;
+  --font-sans: "Outfit", "Inter", "system-ui", "sans-serif";
+  --font-serif: "Playfair Display", "serif";
+}
+
+:root {
+  background-color: #0a0a0a;
+  color: white;
+  overflow-x: hidden;
+  cursor: none;
+}
+
+body {
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Custom Cursor */
+.custom-cursor-dot {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 6px;
+  height: 6px;
+  background-color: white;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 9999;
+  mix-blend-mode: difference;
+}
+
+.custom-cursor-follower {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 40px;
+  height: 40px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 9998;
+  mix-blend-mode: difference;
+}
+
+/* Magnetic Interaction */
+.magnetic-wrap {
+  display: inline-block;
+  position: relative;
+}
+
+.magnetic-content {
+  display: inline-block;
+  will-change: transform;
+}
+
+/* Awwwards Typography Reveal */
+.char-scramble {
+  display: inline-block;
+  position: relative;
+}
+
+.font-serif-italic {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 400;
+}
+
+.text-ultra-thin {
+  font-weight: 100;
+  letter-spacing: 0.8em;
+  text-transform: uppercase;
+  font-size: 0.7rem;
+}
+
+/* Lenis Recommended CSS */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+/* Background Grain Layer */
+.bg-grain {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 9000;
+  opacity: 0.05;
+  background-image: url('https://grain-y.com/assets/grain.png');
+}
+
+/* Data Stream Animation */
+@keyframes data-stream {
+  0% {
+    transform: translateY(-100%);
+    opacity: 0;
+  }
+
+  50% {
+    opacity: 1;
+  }
+
+  100% {
+    transform: translateY(100%);
+    opacity: 0;
+  }
+}
+
+.data-stream-line {
+  position: absolute;
+  width: 1px;
+  height: 100px;
+  background: linear-gradient(to bottom, transparent, var(--color-electric-blue), transparent);
+  animation: data-stream 3s infinite linear;
+}
+
+/* Blueprint Schematic Styles */
+.blueprint-svg {
+  filter: drop-shadow(0 0 5px rgba(0, 210, 255, 0.2));
+}
+
+.blueprint-line {
+  stroke: rgba(255, 255, 255, 0.1);
+  stroke-width: 0.5;
+  stroke-dasharray: 4 4;
+}
+
+/* Hide scrollbar */
+::-webkit-scrollbar {
+  display: none;
+}
+
+* {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
