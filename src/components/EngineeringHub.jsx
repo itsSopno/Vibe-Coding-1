@@ -41,7 +41,7 @@ const EngineeringHub = () => {
                     {/* Visual Blueprint Centerpiece */}
                     <div className="absolute inset-0 flex items-center justify-center">
                         <img
-                            src="https://images.unsplash.com/photo-1541139434812-78d102029b53?auto=format&fit=crop&q=80&w=2000"
+                            src="https://i.postimg.cc/q7TmPzYZ/8202e32a52b2d68be1ebce619e4e9e1f.jpg"
                             alt="F1 Engineering"
                             className="w-[80%] h-auto opacity-30 grayscale contrast-150 brightness-50 mix-blend-screen"
                         />

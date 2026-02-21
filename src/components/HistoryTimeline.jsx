@@ -3,9 +3,9 @@ import gsap from 'gsap';
 import ScrambleText from './ScrambleText';
 
 const timelineData = [
-    { year: "1950", title: "The Inaugural", serif: "Birth", img: "https://images.unsplash.com/photo-1594739542713-39d2cbb54d00?auto=format&fit=crop&q=80&w=1000", desc: "The official inception of the World Championship, beginning a legacy of speed." },
-    { year: "1988", title: "Senna vs Prost", serif: "Rivalry", img: "https://images.unsplash.com/photo-1533130061792-64b345e4a833?auto=format&fit=crop&q=80&w=1000", desc: "The defining era of technical dominance and psychological warfare on the grid." },
-    { year: "2024", title: "Carbon Neutral", serif: "Future", img: "https://images.unsplash.com/photo-1541139434812-78d102029b53?auto=format&fit=crop&q=80&w=1000", desc: "Redefining the boundaries of high-speed performance with sustainable propulsion." }
+    { year: "1950", title: "The Inaugural", serif: "Birth", img: "https://i.postimg.cc/RFTQ3PNy/2770d0ae7847b78da45da913cf09407e.jpg", desc: "The official inception of the World Championship, beginning a legacy of speed." },
+    { year: "1988", title: "Senna vs Prost", serif: "Rivalry", img: "https://f1banter.wordpress.com/wp-content/uploads/2010/03/suzuka90_1.jpeg", desc: "The defining era of technical dominance and psychological warfare on the grid." },
+    { year: "2024", title: "Carbon Neutral", serif: "Future", img: "https://i.postimg.cc/PrDQdd12/e9df98f58e664000f0a53178790f8c34.jpg", desc: "Redefining the boundaries of high-speed performance with sustainable propulsion." }
 ];
 
 const HistoryTimeline = () => {
