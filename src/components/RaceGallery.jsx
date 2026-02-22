@@ -1,7 +1,7 @@
 import React, { useRef, useState } from 'react';
-
+import monaco from '../assets/monaco.mp4'
 const races = [
-    { id: 'monaco', title: 'Circuit de Monaco', year: '1929', video: 'https://assets.mixkit.co/videos/preview/mixkit-formula-one-car-racing-on-a-track-4033-large.mp4' },
+    { id: 'monaco', title: 'Circuit de Monaco', year: '1929', video: monaco },
     { id: 'silverstone', title: 'Silverstone Circuit', year: '1950', video: 'https://assets.mixkit.co/videos/preview/mixkit-pit-crew-working-on-a-racing-car-4034-large.mp4' },
     { id: 'monza', title: 'Autodromo di Monza', year: '1922', video: 'https://assets.mixkit.co/videos/preview/mixkit-racing-car-driving-on-a-track-at-sunset-4035-large.mp4' }
 ];

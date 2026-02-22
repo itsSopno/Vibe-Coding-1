@@ -23,7 +23,7 @@ const CockpitView = () => {
             {/* Background POV with high-end editorial blur */}
             <div className="absolute inset-0 z-0">
                 <img
-                    src="https://images.unsplash.com/photo-1594739542713-39d2cbb54d00?auto=format&fit=crop&q=80&w=2000"
+                    src="https://www.operationsports.com/wp-content/uploads/2024/11/f1-24-ps5-pro-2.jpg?fit=1920%2C1080"
                     alt="F1 Cockpit POV"
                     className="w-full h-full object-cover brightness-50 contrast-125 scale-110 blur-[2px]"
                 />
@@ -45,7 +45,7 @@ const CockpitView = () => {
                 <div className="relative group">
                     <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[60%] h-[30%] bg-electric-blue/5 blur-[80px] rounded-full" />
                     <img
-                        src="https://images.unsplash.com/photo-1541139434812-78d102029b53?auto=format&fit=crop&q=80&w=2000"
+                        src="https://wallpapercave.com/wp/wp2427280.jpg"
                         alt="Technical Detail"
                         className="w-full h-auto opacity-40 grayscale brightness-150 contrast-150 mix-blend-lighten"
                     />
