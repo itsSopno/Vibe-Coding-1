@@ -1,13 +1,13 @@
 import React, { useEffect, useRef } from 'react';
 import gsap from 'gsap';
-
+import RedBull from '../assets/Redbull.mp4'
 const chapters = [
     {
         id: "pitstop",
         title: "Mechanical",
         serifTitle: "Precision",
         tag: "Efficiency at Limit",
-        video: "https://assets.mixkit.co/videos/preview/mixkit-pit-crew-working-on-a-racing-car-4034-large.mp4",
+        video: RedBull,
         desc: "2 seconds of choreographed chaos. Every movement is calculated with medical precision."
     },
     {
